@@ -1,0 +1,13 @@
+{
+  "token": "BOT_TOKEN_BURAYA",
+  "guildId": "SUNUCU_ID_BURAYA",
+  "logChannelId": "LOG_KANAL_ID_BURAYA",
+  "whitelist": [
+    "SAHIP_ID_BURAYA",
+    "GUVENLI_YETKILI_ID_BURAYA"
+  ],
+  "protections": {
+    "channelDelete": true,
+    "roleDelete": true
+  }
+}
